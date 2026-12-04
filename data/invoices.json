@@ -1,0 +1,743 @@
+[
+  {
+    "bill": "01",
+    "supplier": "SIDANA SHOE MATERIAL",
+    "gstin": "07ARCPS9732Q1ZW",
+    "invoice_no": "SSM/3694/26-27",
+    "date": "2026-11-25",
+    "cgst": 2411.8,
+    "sgst": 2411.8,
+    "igst": 0.0,
+    "round_off": -0.1,
+    "total": 33174.0,
+    "freight_unknown": false,
+    "notes": "Image says 'continued to page number 2'; obtain continuation to confirm completeness. Abbreviated descriptions retained as printed.",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "PAPER M G PAPER ADE",
+        "hsn": "48026920",
+        "qty": 20.0,
+        "unit": "REAM",
+        "rate": 170.0,
+        "gst_pct": 18.0,
+        "amount": 3400.0,
+        "material_key": "MG PAPER ADE",
+        "flags": [],
+        "unit_raw": "REEM"
+      },
+      {
+        "item": "TINGLE/ NAIL",
+        "hsn": "73170011",
+        "qty": 50.0,
+        "unit": "PKT",
+        "rate": 56.0,
+        "gst_pct": 18.0,
+        "amount": 2800.0,
+        "material_key": "TINGLE NAIL",
+        "flags": [],
+        "unit_raw": "PKT"
+      },
+      {
+        "item": "ADHESIVES EIIE DENDRITE EXP/ BOS",
+        "hsn": "35069190",
+        "qty": 1.0,
+        "unit": "DRUM",
+        "rate": 7430.0,
+        "gst_pct": 18.0,
+        "amount": 7430.0,
+        "material_key": "DENDRITE EXP BOS",
+        "flags": [
+          "Same printed description and unit as line 4, but rate is Rs 630 higher",
+          "confirm drum size and grade."
+        ],
+        "unit_raw": "DRUM"
+      },
+      {
+        "item": "ADHESIVES EIIE DENDRITE EXP/ BOS",
+        "hsn": "35069190",
+        "qty": 1.0,
+        "unit": "DRUM",
+        "rate": 6800.0,
+        "gst_pct": 18.0,
+        "amount": 6800.0,
+        "material_key": "DENDRITE EXP BOS",
+        "flags": [
+          "Same printed description and unit as line 3 at a different rate",
+          "pack size and grade are unstated."
+        ],
+        "unit_raw": "DRUM"
+      },
+      {
+        "item": "OLD DHOTI I",
+        "hsn": "63090000",
+        "qty": 100.0,
+        "unit": "PCS",
+        "rate": 9.5,
+        "gst_pct": 5.0,
+        "amount": 950.0,
+        "material_key": "OLD DHOTI I",
+        "flags": [],
+        "unit_raw": "PCS"
+      },
+      {
+        "item": "BRUSH 1 inch R",
+        "hsn": "96033090",
+        "qty": 2.0,
+        "unit": "DOZEN",
+        "rate": 135.0,
+        "gst_pct": 18.0,
+        "amount": 270.0,
+        "material_key": "BRUSH 1 INCH R",
+        "flags": [],
+        "unit_raw": "DOZN"
+      },
+      {
+        "item": "PUNCH A0 CUTTER KNIFE",
+        "hsn": "82119200",
+        "qty": 5.0,
+        "unit": "PCS",
+        "rate": 40.0,
+        "gst_pct": 18.0,
+        "amount": 200.0,
+        "material_key": "PUNCH A0 CUTTER KNIFE",
+        "flags": [
+          "Product code A0/AO is unclear in the photo",
+          "verify against supplier SKU."
+        ],
+        "unit_raw": "PCS"
+      },
+      {
+        "item": "NARROW WOVEN FABRIC BEE",
+        "hsn": "58062000",
+        "qty": 2.0,
+        "unit": "ROLL",
+        "rate": 360.0,
+        "gst_pct": 5.0,
+        "amount": 720.0,
+        "material_key": "NARROW WOVEN FABRIC BEE",
+        "flags": [],
+        "unit_raw": "ROLL"
+      },
+      {
+        "item": "INSOLE SHEET BDFB MM TEXON T-966",
+        "hsn": "48119099",
+        "qty": 2.0,
+        "unit": "PCS",
+        "rate": 260.0,
+        "gst_pct": 18.0,
+        "amount": 520.0,
+        "material_key": "TEXON T966 INSOLE",
+        "flags": [
+          "Abbreviation BDFB is transcribed from the photo",
+          "confirm specification before matching future purchases."
+        ],
+        "unit_raw": "PCS"
+      },
+      {
+        "item": "INSOLE SHEET ADE FINTEX",
+        "hsn": "48239012",
+        "qty": 1.0,
+        "unit": "PCS",
+        "rate": 195.0,
+        "gst_pct": 18.0,
+        "amount": 195.0,
+        "material_key": "ADE FINTEX INSOLE",
+        "flags": [],
+        "unit_raw": "PCS"
+      },
+      {
+        "item": "PU FOAM SHEET ADE WASTAGE",
+        "hsn": "39159063",
+        "qty": 5.15,
+        "unit": "KG",
+        "rate": 170.0,
+        "gst_pct": 18.0,
+        "amount": 875.5,
+        "material_key": "PU FOAM ADE WASTAGE",
+        "flags": [],
+        "unit_raw": "KG"
+      },
+      {
+        "item": "ADHESIVES RUBBER SO ADA0",
+        "hsn": "35069190",
+        "qty": 2.0,
+        "unit": "PCS",
+        "rate": 1650.0,
+        "gst_pct": 18.0,
+        "amount": 3300.0,
+        "material_key": "RUBBER SO ADA0 ADHESIVE",
+        "flags": [
+          "Final product-code character ADA0/ADAO is unclear",
+          "confirm supplier SKU."
+        ],
+        "unit_raw": "PCS"
+      },
+      {
+        "item": "THREADS HG 703",
+        "hsn": "54011000",
+        "qty": 4.0,
+        "unit": "PCS",
+        "rate": 120.0,
+        "gst_pct": 5.0,
+        "amount": 480.0,
+        "material_key": "THREAD HG703",
+        "flags": [],
+        "unit_raw": "PCS"
+      },
+      {
+        "item": "NAIL TIGER AHE BUTTERS",
+        "hsn": "73170030",
+        "qty": 1.0,
+        "unit": "KG",
+        "rate": 200.0,
+        "gst_pct": 18.0,
+        "amount": 200.0,
+        "material_key": "NAIL TIGER AHE BUTTERS",
+        "flags": [
+          "Same printed description as line 15, but Rs 200/kg versus Rs 210/kg",
+          "ask for size/grade detail."
+        ],
+        "unit_raw": "KG"
+      },
+      {
+        "item": "NAIL TIGER AHE BUTTERS",
+        "hsn": "73170030",
+        "qty": 1.0,
+        "unit": "KG",
+        "rate": 210.0,
+        "gst_pct": 18.0,
+        "amount": 210.0,
+        "material_key": "NAIL TIGER AHE BUTTERS",
+        "flags": [
+          "Same printed description as line 14 with a 5% higher rate",
+          "ask for size/grade detail."
+        ],
+        "unit_raw": "KG"
+      }
+    ],
+    "charges": [],
+    "source_url": "https://drive.google.com/file/d/1NM6l9mXx3BdtOOLIuTtedgHyvIL1AL10/view"
+  },
+  {
+    "bill": "02",
+    "supplier": "TEAMASIA MARKETING PVT. LTD.",
+    "gstin": "07AACCT4957E1Z9",
+    "invoice_no": "TA2627-6478",
+    "date": "2026-11-20",
+    "cgst": 213.13,
+    "sgst": 213.13,
+    "igst": 0.0,
+    "round_off": -0.26,
+    "total": 8951.0,
+    "freight_unknown": false,
+    "notes": "",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "Textile Fabric Coated with PVC Rexine - EURIC-BROWN",
+        "hsn": "59031090",
+        "qty": 27.5,
+        "unit": "MTR",
+        "rate": 310.0,
+        "gst_pct": 5.0,
+        "amount": 8525.0,
+        "material_key": "PVC REXINE EURIC BROWN",
+        "flags": [],
+        "unit_raw": "MTR"
+      }
+    ],
+    "charges": [],
+    "source_url": "https://drive.google.com/file/d/1LgiFCKzgYZDWZGIOOrdSAFHKkku96aOE/view"
+  },
+  {
+    "bill": "03",
+    "supplier": "SYNERGY PELLI PVT LTD",
+    "gstin": "33AAYCS0805Q1ZP",
+    "invoice_no": "SYN/404/26-27",
+    "date": "2026-11-20",
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 12533.75,
+    "round_off": 0.25,
+    "total": 263209.0,
+    "freight_unknown": false,
+    "notes": "92 pieces; invoiced by area, not by piece.",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "COW CRUST LEATHER IMP (BT-0990260528) - COW REGAL CRUST LEATHER, BEIGE, 1.2/1.4 MM",
+        "hsn": "41041100",
+        "qty": 1355.0,
+        "unit": "SQFT",
+        "rate": 185.0,
+        "gst_pct": 5.0,
+        "amount": 250675.0,
+        "material_key": "COW REGAL CRUST BEIGE 1.2-1.4MM",
+        "flags": [],
+        "unit_raw": "SQFT",
+        "pieces": 92,
+        "batch": "990260528"
+      }
+    ],
+    "charges": [],
+    "source_url": "https://drive.google.com/file/d/1jnllER_ikXexKwEaBy_e0LjqjFUk55N8/view"
+  },
+  {
+    "bill": "04",
+    "supplier": "SIDANA SHOE MATERIAL",
+    "gstin": "07ARCPS9732Q1ZW",
+    "invoice_no": "SSM/3635/26-27",
+    "date": "2026-11-20",
+    "cgst": 243.36,
+    "sgst": 243.36,
+    "igst": 0.0,
+    "round_off": 0.28,
+    "total": 3191.0,
+    "freight_unknown": false,
+    "notes": "",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "BONDED LEATHER BORD BAE 08MM",
+        "hsn": "48119017",
+        "qty": 8.0,
+        "unit": "PCS",
+        "rate": 270.0,
+        "gst_pct": 18.0,
+        "amount": 2160.0,
+        "material_key": "BONDED LEATHER BORD BAE 08MM",
+        "flags": [
+          "Thickness is printed as 08MM",
+          "confirm whether this means 0.8 mm before price matching."
+        ],
+        "unit_raw": "PCS"
+      },
+      {
+        "item": "MICRO CELLULAR SHEET EI 2WHITE",
+        "hsn": "40081110",
+        "qty": 8.0,
+        "unit": "PCS",
+        "rate": 68.0,
+        "gst_pct": 18.0,
+        "amount": 544.0,
+        "material_key": "MICRO CELLULAR EI 2 WHITE",
+        "flags": [],
+        "unit_raw": "PCS"
+      }
+    ],
+    "charges": [],
+    "source_url": "https://drive.google.com/file/d/1g9Ecf87a34XjOTji1cd7iFxbIQQc8meO/view"
+  },
+  {
+    "bill": "05",
+    "supplier": "JAIN TEX NONWOVENS (P) LTD.",
+    "gstin": "07AABCJ6780A1ZR",
+    "invoice_no": "JNPL/26-27/3909",
+    "date": "2026-11-20",
+    "cgst": 166.4,
+    "sgst": 166.4,
+    "igst": 0.0,
+    "round_off": 0.2,
+    "total": 6989.0,
+    "freight_unknown": false,
+    "notes": "Tax summary includes freight in taxable value.",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "NON WOVEN FABRICS (25GSM TO 70 GSM)",
+        "hsn": "56031200",
+        "qty": 28.0,
+        "unit": "KG",
+        "rate": 202.0,
+        "gst_pct": 5.0,
+        "amount": 5656.0,
+        "material_key": "NONWOVEN FABRIC 25-70GSM",
+        "flags": [
+          "Wide GSM range is not a precise specification",
+          "confirm exact GSM and width for supplier comparisons."
+        ],
+        "unit_raw": "KG"
+      }
+    ],
+    "charges": [
+      {
+        "type": "FREIGHT & FORWARDING CHARGES",
+        "amount": 1000.0,
+        "gst_pct": 5.0
+      }
+    ],
+    "source_url": "https://drive.google.com/file/d/1KY2am79PxzG_0xYsPFevYmOSnJkxq1W7/view"
+  },
+  {
+    "bill": "06",
+    "supplier": "SYNERGY PELLI PVT LTD",
+    "gstin": "33AAYCS0805Q1ZP",
+    "invoice_no": "SYN/396/26-27",
+    "date": "2026-11-17",
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 4381.81,
+    "round_off": -0.06,
+    "total": 92018.0,
+    "freight_unknown": false,
+    "notes": "28 pieces; rate and quantity are per square foot.",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "COW CRUST IMP (BT-0579260421) - COW REGAL CRUST LEATHER, BEIGE, 1.2/1.4 MM",
+        "hsn": "41041100",
+        "qty": 271.25,
+        "unit": "SQFT",
+        "rate": 185.0,
+        "gst_pct": 5.0,
+        "amount": 50181.25,
+        "material_key": "COW REGAL CRUST BEIGE 1.2-1.4MM",
+        "flags": [],
+        "unit_raw": "SQFT",
+        "pieces": 18,
+        "batch": "579260421"
+      },
+      {
+        "item": "COW CRUST LEATHER - COW MENDOZA LEATHER, TAN, 1.2/1.4 MM",
+        "hsn": "41041100",
+        "qty": 227.0,
+        "unit": "SQFT",
+        "rate": 165.0,
+        "gst_pct": 5.0,
+        "amount": 37455.0,
+        "material_key": "COW MENDOZA TAN 1.2-1.4MM",
+        "flags": [],
+        "unit_raw": "SQFT",
+        "pieces": 10
+      }
+    ],
+    "charges": [],
+    "source_url": "https://drive.google.com/file/d/1O589Hy7U43xJ1hEy_qD3W7MOCLSkhzDy/view"
+  },
+  {
+    "bill": "07",
+    "supplier": "D.S.M SOLE PRODUCTS PVT.LTD",
+    "gstin": "09AADCD0939P1Z7",
+    "invoice_no": "AGR/4715",
+    "date": "2026-11-16",
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 7875.0,
+    "round_off": 0.0,
+    "total": 51625.0,
+    "freight_unknown": true,
+    "notes": "Freight Paid / To Pay: TO PAY; amount absent. PO by mail says quantity 190; billed quantity and size breakdown total 175 pairs. Six cartons are packaging, not purchase units.",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "SOLE BLACK (ART-HARVEY (A+B))",
+        "hsn": "64062000",
+        "qty": 175.0,
+        "unit": "PAIR",
+        "rate": 250.0,
+        "gst_pct": 18.0,
+        "amount": 43750.0,
+        "material_key": "HARVEY A+B BLACK SOLE",
+        "flags": [
+          "PO quantity 190 versus billed 175 pairs: reconcile the 15-pair difference.",
+          "Unpriced freight TO PAY means known landed cost is a lower bound."
+        ],
+        "unit_raw": "PAIR",
+        "pieces": 6
+      }
+    ],
+    "charges": [],
+    "source_url": "https://drive.google.com/file/d/1y4Ik79daarAX7O0FLwmkCNJHcO1JLsIj/view"
+  },
+  {
+    "bill": "08",
+    "supplier": "SYNERGY PELLI PVT LTD",
+    "gstin": "33AAYCS0805Q1ZP",
+    "invoice_no": "SYN/393/26-27",
+    "date": "2026-11-14",
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2923.15,
+    "round_off": -0.15,
+    "total": 61386.0,
+    "freight_unknown": false,
+    "notes": "15 pieces, billed in square feet; natural Arthur crust is not beige Regal or tan Mendoza.",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "COW CRUST IMPORT (BT-1820261025) - COW ARTHUR CRUST LEATHER, NATURAL, 1.2/1.4 MM",
+        "hsn": "41041100",
+        "qty": 343.9,
+        "unit": "SQFT",
+        "rate": 170.0,
+        "gst_pct": 5.0,
+        "amount": 58463.0,
+        "material_key": "COW ARTHUR NATURAL 1.2-1.4MM",
+        "flags": [],
+        "unit_raw": "SQFT",
+        "pieces": 15,
+        "batch": "1820261025"
+      }
+    ],
+    "charges": [],
+    "source_url": "https://drive.google.com/file/d/1uuES8sXEuadoHEVfvMGTH1ASHMVVrxvH/view"
+  },
+  {
+    "bill": "09",
+    "supplier": "ASHOK LEATHER ENTERPRISES",
+    "gstin": "09AHZPM8615P1Z2",
+    "invoice_no": "ALE/26-27/159",
+    "date": "2026-11-14",
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2021.52,
+    "round_off": 0.08,
+    "total": 42452.0,
+    "freight_unknown": true,
+    "notes": "Terms TO PAY with Porter by road; freight amount absent. Source is marked TRIPLICATE FOR SUPPLIER. Ten leather pieces; billed by area.",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "COW LEATHER - PATENT, BLACK",
+        "hsn": "41071900",
+        "qty": 223.78,
+        "unit": "SQFT",
+        "rate": 180.0,
+        "gst_pct": 5.0,
+        "amount": 40280.4,
+        "material_key": "COW PATENT BLACK",
+        "flags": [
+          "Unpriced transport TO PAY",
+          "Rs 180.6703/sqft includes packing only."
+        ],
+        "unit_raw": "SQFT",
+        "pieces": 10
+      }
+    ],
+    "charges": [
+      {
+        "type": "PACKING CHARGES",
+        "amount": 150.0,
+        "gst_pct": 5.0
+      }
+    ],
+    "source_url": "https://drive.google.com/file/d/1JwjDnwE5M4xwj_InumvRbs9R4-4rUoHR/view"
+  },
+  {
+    "bill": "10",
+    "supplier": "ASHOK LEATHER ENTERPRISES",
+    "gstin": "09AHZPM8615P1Z2",
+    "invoice_no": "ALE/26-27/160",
+    "date": "2026-11-14",
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 945.45,
+    "round_off": -0.45,
+    "total": 19854.0,
+    "freight_unknown": true,
+    "notes": "Terms TO PAY with Porter by road; transport amount absent. Five leather pieces; billed by area.",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "COW LEATHER - PATENT, BLACK",
+        "hsn": "41071900",
+        "qty": 105.05,
+        "unit": "SQFT",
+        "rate": 180.0,
+        "gst_pct": 5.0,
+        "amount": 18909.0,
+        "material_key": "COW PATENT BLACK",
+        "flags": [
+          "No packing charge here although bill 09 adds Rs 150",
+          "ask whether packing was combined.",
+          "Unpriced transport TO PAY means full landed cost cannot be finalized."
+        ],
+        "unit_raw": "SQFT",
+        "pieces": 5
+      }
+    ],
+    "charges": [],
+    "source_url": "https://drive.google.com/file/d/1KwWdCCCrAxEGfJzSIDCYUXMvoVRNZHVP/view"
+  },
+  {
+    "bill": "11",
+    "supplier": "Eskay Sales Corporation",
+    "gstin": "09AAAFE4248C1ZS",
+    "invoice_no": "26-27/ATI/22611",
+    "date": "2026-11-23",
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 2630.88,
+    "round_off": 0.12,
+    "total": 17247.0,
+    "freight_unknown": false,
+    "notes": "Buckle design differs from bill 12; not a like-for-like price change.",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "BUCKLE PCS - 24596-1mm N F Golden L F",
+        "hsn": "83089019",
+        "qty": 522.0,
+        "unit": "PCS",
+        "rate": 28.0,
+        "gst_pct": 18.0,
+        "amount": 14616.0,
+        "material_key": "BUCKLE 24596 1MM NF GOLDEN LF",
+        "flags": [
+          "Small design/finish text is unclear",
+          "verify 24596-1mm N F Golden L F against supplier SKU."
+        ],
+        "unit_raw": "PCS"
+      }
+    ],
+    "charges": [],
+    "source_url": "https://drive.google.com/file/d/126oKO8z48lEqbOF17klCGyqYeFvNjX8j/view"
+  },
+  {
+    "bill": "12",
+    "supplier": "Eskay Sales Corporation",
+    "gstin": "09AAAFE4248C1ZS",
+    "invoice_no": "26-27/ATI/21870",
+    "date": "2026-11-14",
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 1284.48,
+    "round_off": -0.48,
+    "total": 8420.0,
+    "freight_unknown": false,
+    "notes": "Courier line is faint, but reads Rs 220 and is independently reconciled by taxable total Rs 7,136 less item Rs 6,916.",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "BUCKLE PCS - 53779-1mm Old Gold",
+        "hsn": "83089019",
+        "qty": 532.0,
+        "unit": "PCS",
+        "rate": 13.0,
+        "gst_pct": 18.0,
+        "amount": 6916.0,
+        "material_key": "BUCKLE 53779 1MM OLD GOLD",
+        "flags": [
+          "Courier line is faint",
+          "Rs 220 is supported by the tax summary and total."
+        ],
+        "unit_raw": "PCS"
+      }
+    ],
+    "charges": [
+      {
+        "type": "Postage/Courier Expenses (Sale)",
+        "amount": 220.0,
+        "gst_pct": 18.0
+      }
+    ],
+    "source_url": "https://drive.google.com/file/d/1AjjmarKQEC_UCg3qPS4idx53GH_0YWgi/view"
+  },
+  {
+    "bill": "13",
+    "supplier": "Eskay Sales Corporation",
+    "gstin": "09AAAFE4248C1ZS",
+    "invoice_no": "26-27/ATI/21744",
+    "date": "2026-11-13",
+    "cgst": 0.0,
+    "sgst": 0.0,
+    "igst": 4032.0,
+    "round_off": 0.0,
+    "total": 26432.0,
+    "freight_unknown": false,
+    "notes": "First item's HSN appears 43082930; second appears 40082930; tax-summary code also requires a clearer source. Do not silently normalize conflicting HSNs.",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "Latex/Foam D22 3mm Green (Sq Mtr)",
+        "hsn": "43082930",
+        "qty": 60.0,
+        "unit": "SQM",
+        "rate": 270.0,
+        "gst_pct": 18.0,
+        "amount": 16200.0,
+        "material_key": "LATEX FOAM D22 3MM GREEN",
+        "flags": [
+          "HSN appears 43082930 versus 40082930 on line 2",
+          "verify both against original and tax summary."
+        ],
+        "unit_raw": "SQM",
+        "hsn_unclear": true
+      },
+      {
+        "item": "Latex Foam D18 5 mm Cream White (Sq. Mtr)",
+        "hsn": "40082930",
+        "qty": 20.0,
+        "unit": "SQM",
+        "rate": 310.0,
+        "gst_pct": 18.0,
+        "amount": 6200.0,
+        "material_key": "LATEX FOAM D18 5MM CREAM WHITE",
+        "flags": [
+          "HSN conflicts with line 1 / faint summary",
+          "confirm correct classification before use."
+        ],
+        "unit_raw": "SQM",
+        "hsn_unclear": true
+      }
+    ],
+    "charges": [],
+    "source_url": "https://drive.google.com/file/d/1MByyjbh4iPRT4ByoQuXOxBgvX0LOkSvz/view"
+  },
+  {
+    "bill": "14",
+    "supplier": "ADVANTAGE",
+    "gstin": "07AAJPY9133D1ZE",
+    "invoice_no": "ADV/1315/26-27",
+    "date": "2026-11-13",
+    "cgst": 5467.5,
+    "sgst": 5467.5,
+    "igst": 0.0,
+    "round_off": 0.0,
+    "total": 71685.0,
+    "freight_unknown": false,
+    "notes": "Header payment terms 45 Days; footer says 24% interest if unpaid more than 15 days. Clarify agreed credit period.",
+    "unclear_fields": [],
+    "items": [
+      {
+        "item": "AF-27159",
+        "hsn": "38099390",
+        "qty": 20.0,
+        "unit": "KG",
+        "rate": 550.0,
+        "gst_pct": 18.0,
+        "amount": 11000.0,
+        "material_key": "AF27159",
+        "flags": [],
+        "unit_raw": "KG"
+      },
+      {
+        "item": "P-38009 (EASYCRUST)",
+        "hsn": "38099390",
+        "qty": 25.0,
+        "unit": "KG",
+        "rate": 940.0,
+        "gst_pct": 18.0,
+        "amount": 23500.0,
+        "material_key": "P38009 EASYCRUST",
+        "flags": [],
+        "unit_raw": "KG"
+      },
+      {
+        "item": "SUPERIOR TOP SELFSHINE CREAM",
+        "hsn": "38099390",
+        "qty": 25.0,
+        "unit": "KG",
+        "rate": 1050.0,
+        "gst_pct": 18.0,
+        "amount": 26250.0,
+        "material_key": "SUPERIOR TOP SELFSHINE CREAM",
+        "flags": [],
+        "unit_raw": "KG"
+      }
+    ],
+    "charges": [],
+    "source_url": "https://drive.google.com/file/d/1dC9Yw9dTJsXBjOIIS-aReynwo29cf9bk/view"
+  }
+]

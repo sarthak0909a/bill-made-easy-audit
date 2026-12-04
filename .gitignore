@@ -1,0 +1,15 @@
+.env
+*.sqlite3
+*.sqlite3-*
+__pycache__/
+.venv/
+.pytest_cache/
+recordings/
+inspection/
+tmp*/
+*.zip
+tools/desktop_sheet.py
+tools/file_dialog.py
+tools/sheet_accessibility.py
+tools/sheet_uia.ps1
+tools/record_live_demo.py

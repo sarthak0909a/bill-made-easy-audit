@@ -1,0 +1,116 @@
+[
+  {
+    "bills": "01",
+    "type": "Question",
+    "field": "Adhesive rate",
+    "explanation": "Lines 3 and 4 have the same printed adhesive description but Rs 7,430 versus Rs 6,800 per drum (9.26% spread); confirm grade and drum size."
+  },
+  {
+    "bills": "01",
+    "type": "Question",
+    "field": "Nail rate",
+    "explanation": "Lines 14 and 15 use the same nail description at Rs 200 and Rs 210/kg (5% spread); request the missing size/grade distinction."
+  },
+  {
+    "bills": "01",
+    "type": "Completeness",
+    "field": "Page count",
+    "explanation": "The photo says 'continued to page number 2' but only one image is supplied for this invoice; obtain the continuation before claiming invoice completeness."
+  },
+  {
+    "bills": "01",
+    "type": "Unclear",
+    "field": "Product codes",
+    "explanation": "Small abbreviated product codes, including A0/AO and ADA0/ADAO, need supplier confirmation before automatic SKU matching."
+  },
+  {
+    "bills": "04",
+    "type": "Unclear",
+    "field": "Thickness",
+    "explanation": "Bonded leather board is described as 08MM; confirm whether the intended thickness is 0.8 mm before comparing prices."
+  },
+  {
+    "bills": "05",
+    "type": "Cost impact",
+    "field": "Freight",
+    "explanation": "Rs 1,000 freight adds Rs 35.7143/kg, lifting nonwoven cost from Rs 202 to Rs 237.7143/kg before GST (+17.68%)."
+  },
+  {
+    "bills": "05",
+    "type": "Question",
+    "field": "Specification",
+    "explanation": "The nonwoven description spans 25-70 GSM without exact GSM or width, so supplier price matching would be unreliable."
+  },
+  {
+    "bills": "07",
+    "type": "Question",
+    "field": "Order quantity",
+    "explanation": "The PO note says 190 pairs but 175 pairs are billed and the size breakdown totals 175; reconcile the 15-pair difference with the order/receipt."
+  },
+  {
+    "bills": "07",
+    "type": "Missing cost",
+    "field": "Freight",
+    "explanation": "Freight is marked TO PAY with no value, so Rs 250/pair is only the known invoiced-cost floor."
+  },
+  {
+    "bills": "09",
+    "type": "Missing cost",
+    "field": "Freight",
+    "explanation": "Porter transport is TO PAY without an amount, so Rs 180.6703/sqft includes packing but is not the final landed cost."
+  },
+  {
+    "bills": "10",
+    "type": "Missing cost",
+    "field": "Freight",
+    "explanation": "Porter transport is TO PAY without an amount; add the carrier receipt before treating Rs 180/sqft as full landed cost."
+  },
+  {
+    "bills": "09, 10",
+    "type": "Question",
+    "field": "Packing consistency",
+    "explanation": "Both same-day patent-black leather bills charge Rs 180/sqft, but only bill 09 adds Rs 150 packing; confirm whether packing covers both shipments."
+  },
+  {
+    "bills": "09",
+    "type": "Document",
+    "field": "Invoice copy",
+    "explanation": "The supplied image is marked TRIPLICATE FOR SUPPLIER; request the recipient copy for the purchase records."
+  },
+  {
+    "bills": "12",
+    "type": "Unclear",
+    "field": "Courier",
+    "explanation": "The courier line is faint; Rs 220 is supported by taxable value Rs 7,136 less goods Rs 6,916 and should still be checked against a clearer copy."
+  },
+  {
+    "bills": "13",
+    "type": "Unclear",
+    "field": "HSN",
+    "explanation": "The first foam HSN appears 43082930 and the second 40082930, while the summary is faint; obtain the original to confirm the correct codes."
+  },
+  {
+    "bills": "14",
+    "type": "Question",
+    "field": "Payment terms",
+    "explanation": "The header grants 45 days but the footer applies 24% interest after 15 days; confirm the agreed credit period in writing."
+  },
+  {
+    "bills": "03, 06",
+    "type": "Price tracker",
+    "field": "Repeated material",
+    "explanation": "Beige Regal cow crust, 1.2/1.4 mm, remains Rs 185/sqft on Nov 17 and Nov 20 across different batches from the same supplier."
+  },
+  {
+    "bills": "11, 12",
+    "type": "Comparison limit",
+    "field": "Buckle designs",
+    "explanation": "Rs 28 and Rs 13 buckles have different design/finish references, so their prices are not evidence of a like-for-like supplier increase."
+  },
+  {
+    "bills": "All",
+    "type": "Comparison limit",
+    "field": "Cross-supplier coverage",
+    "explanation": "No clearly identical material/specification is supplied by multiple suppliers in these 14 photos; cross-supplier savings cannot be reliably claimed."
+  }
+]
